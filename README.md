@@ -12,6 +12,7 @@ Mac App Store 沙盒限制（Guideline 2.4.5）禁止应用模拟键盘按键。
 2. 解压后将 FlowPaste Helper.app 拖入应用程序文件夹
 3. 打开 FlowPaste Helper，授予辅助功能权限
 4. 在 FlowPaste 设置中启用「自动粘贴」
+5. 需要开机自启的话，在 FlowPaste 设置 →「通用」中打开「登录时自动启动 FlowPaste」，Helper 的开机自启跟随这个开关
 
 ## 工作原理
 
@@ -31,13 +32,14 @@ Helper 向前台应用投递 ⌘V 键盘事件
 
 ## 安全
 
-- 仅监听一个通知名称，仅执行一个动作
+- 仅监听 FlowPaste 主应用的 3 个通知名称（粘贴信号、登录项开/关指示），仅执行两个动作：发送 ⌘V、注册/取消注册自己的登录项
 - 不读取屏幕、不监控键盘、不上传数据
 - 代码开源，可自行审计
 
 ## 卸载
 
-删除应用程序中的 FlowPaste Helper 即可，登录项自动移除。
+建议先在 FlowPaste 设置中关闭「登录时自动启动 FlowPaste」（Helper 的登录项会一并移除），再删除应用程序中的 FlowPaste Helper。
+直接删除应用不会自动移除登录项，如「系统设置 → 登录项与扩展」里留下失效记录，在那里移除即可。
 
 ## License
 

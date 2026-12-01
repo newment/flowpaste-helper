@@ -126,10 +126,11 @@
             <div class="step">
                 <div class="step-title"><span class="step-num">4</span>在 FlowPaste 中启用</div>
                 <div class="step-body">
-                    打开 FlowPaste 设置（<kbd>⌘</kbd><kbd>⇧</kbd><kbd>V</kbd> 呼出面板后按 <kbd>⌘</kbd><kbd>,</kbd>），<br>
-                    在<strong>「自动粘贴」</strong>区块打开<strong>「启用自动粘贴」</strong>开关。<br>
-                    想让 Helper 开机自启的话，在<strong>「通用」</strong>区块打开<strong>「登录时自动启动 FlowPaste」</strong>，
-                    Helper 会随之在登录时启动。
+                    打开 FlowPaste 的设置菜单（点菜单栏图标，或 <kbd>⌘</kbd><kbd>⇧</kbd><kbd>V</kbd> 呼出面板后按 <kbd>⌘</kbd><kbd>,</kbd>），<br>
+                    勾选<strong>「启用自动粘贴」</strong>。<br>
+                    想让 Helper 开机自启的话，在同一个菜单里勾选<strong>「登录时自动启动 FlowPaste」</strong>，
+                    Helper 会随之在登录时启动。<br>
+                    <small>1.1.1 及更早版本的 FlowPaste 按下 ⌘, 打开的是「设置」窗口：两个开关分别在「自动粘贴」和「通用」区块。</small>
                 </div>
             </div>
 
@@ -166,7 +167,7 @@
                 <div class="faq-q">开关已打开但不生效？</div>
                 <div class="faq-a">
                     确保 FlowPaste Helper 正在运行（活动监视器搜索 "FlowPaste Helper"），
-                    且 FlowPaste 设置中「启用自动粘贴」开关已打开。
+                    且 FlowPaste 设置菜单里「启用自动粘贴」已勾选。
                     如果辅助功能开关显示已开但 Helper 未生效，尝试删除条目后重新添加。
                 </div>
             </div>
@@ -174,8 +175,8 @@
             <div class="faq-item">
                 <div class="faq-q">Helper 会开机自启吗？</div>
                 <div class="faq-a">
-                    跟随 FlowPaste 设置 →「通用」→「登录时自动启动 FlowPaste」开关：开关打开时，Helper 随 FlowPaste
-                    一起在登录时启动；关闭时两者都不启动。
+                    跟随 FlowPaste 设置菜单里的「登录时自动启动 FlowPaste」开关（1.1.1 及更早版本在「设置」→「通用」里）：
+                    开关打开时，Helper 随 FlowPaste 一起在登录时启动；关闭时两者都不启动。
                     需 FlowPaste 1.1.1 或更高版本。
                 </div>
             </div>
@@ -183,7 +184,7 @@
             <div class="faq-item">
                 <div class="faq-q">如何卸载？</div>
                 <div class="faq-a">
-                    建议先在 FlowPaste 设置中关闭「登录时自动启动 FlowPaste」（Helper 的登录项会一并移除），
+                    建议先在 FlowPaste 设置菜单里关闭「登录时自动启动 FlowPaste」（1.1.1 及更早版本在「设置」窗口里；Helper 的登录项会一并移除），
                     再删除应用程序中的 FlowPaste Helper。<br>
                     如果直接删除了应用，「系统设置 → 通用 → 登录项与扩展」里可能留下一条失效的 FlowPaste Helper 记录，
                     在那里移除即可。

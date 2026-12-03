@@ -88,10 +88,10 @@
             <span class="badge badge-free">免费</span>
             <span class="badge badge-oss">macOS 14+</span>
             <br>
-            <a class="download-btn" href="download/FlowPaste-Helper-1.1.1.zip" download>
+            <a class="download-btn" href="download/FlowPaste-Helper-1.1.2.zip" download>
                 ⬇ 下载 FlowPaste Helper
             </a>
-            <p class="version">v1.1.1 · 2.0 MB · macOS 14.0+</p>
+            <p class="version">v1.1.2 · 2.0 MB · macOS 14.0+ · 支持 Apple 芯片和 Intel · 已通过 Apple 公证</p>
         </div>
 
         <div class="section">
@@ -100,7 +100,7 @@
             <div class="step">
                 <div class="step-title"><span class="step-num">1</span>下载并解压</div>
                 <div class="step-body">
-                    点击上方下载按钮，获得 <code>FlowPaste-Helper-1.1.1.zip</code>。<br>
+                    点击上方下载按钮，获得 <code>FlowPaste-Helper-1.1.2.zip</code>。<br>
                     解压后将 <strong>FlowPaste Helper.app</strong> 拖入 <strong>应用程序</strong> 文件夹。
                 </div>
             </div>
@@ -108,8 +108,8 @@
             <div class="step">
                 <div class="step-title"><span class="step-num">2</span>打开 Helper</div>
                 <div class="step-body">
-                    双击打开 FlowPaste Helper。首次打开可能提示"无法验证开发者"，请前往
-                    <strong>系统设置 → 隐私与安全性</strong>，点击<strong>仍要打开</strong>。
+                    双击打开 FlowPaste Helper。它使用 Developer ID 签名并已通过 Apple 公证，可以直接打开，
+                    不会再提示「无法验证开发者」。
                     <br>Helper 的开机自启跟随 FlowPaste 的「登录时自动启动 FlowPaste」开关（见第 4 步），无需单独配置。
                 </div>
             </div>
@@ -119,7 +119,8 @@
                 <div class="step-body">
                     首次启动会弹出系统引导窗，点击<strong>「打开系统设置」</strong>。<br>
                     在 <strong>隐私与安全性 → 辅助功能</strong> 列表中找到 <strong>FlowPaste Helper</strong>，
-                    打开开关并<strong>输入密码确认</strong>。
+                    打开开关并<strong>输入密码确认</strong>。<br>
+                    <small>从 1.1.1 及更早版本升级：新版换了签名证书，旧的辅助功能授权不会沿用。请在列表里选中旧的 FlowPaste Helper 点「−」移除，再点「+」重新添加应用程序里的 FlowPaste Helper。</small>
                 </div>
             </div>
 
@@ -169,6 +170,8 @@
                     确保 FlowPaste Helper 正在运行（活动监视器搜索 "FlowPaste Helper"），
                     且 FlowPaste 设置菜单里「启用自动粘贴」已勾选。
                     如果辅助功能开关显示已开但 Helper 未生效，尝试删除条目后重新添加。
+                    <br>从 1.1.1 及更早版本升级到 1.1.2 后自动粘贴失效是正常现象：新版改用 Developer ID 证书签名并通过了 Apple 公证，
+                    旧的辅助功能授权对新签名无效。到 <strong>隐私与安全性 → 辅助功能</strong> 移除旧的 FlowPaste Helper 条目，再重新添加即可。
                 </div>
             </div>
 

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>FlowPaste 官网已搬家</title>
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://newment.github.io/flowpaste/">
+<script>
+// 旧地址下的任何路径（包括 download/ 里的安装包）都搬到新地址的同名路径下；脚本不能用时回到新站首页
+(function () {
+    var path = location.pathname.replace(/^\/flowpaste-helper\/?/, '');
+    location.replace('https://newment.github.io/flowpaste/' + path + location.search + location.hash);
+})();
+</script>
+</head>
+<body>
+<p>FlowPaste 官网已搬到 <a href="https://newment.github.io/flowpaste/">https://newment.github.io/flowpaste/</a>。</p>
+</body>
+</html>
